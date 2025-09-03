@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boletim</title>
+  </head>
+  <body>
+    <center>
+      <h1>Boletim do Pedro</h1>
+
+      <table border="1">
+        <thead>
+
+          
+
+
+
+          <tr>
+            <th>Matérias</th>
+            <th>Presença</th>
+            <th>Participação</th>
+            <th>Caderno</th>
+            <th>Prova</th>
+            <th>Calcular </th>
+            <th>Média Bimestral</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Português</td>
+            <td><input type="text" id="preP"></td>
+            <td><input type="text" id="parP"></td>
+            <td><input type="text" id="cadP"></td>
+            <td><input type="text" id="proP"></td>
+            <td><button onclick="mP()">calcular</button></td>
+            <td id="resP"></td>
+          </tr>
+          <tr>
+            <td>Matematica</td>
+            <td><input type="text" id="preM"></td>
+            <td><input type="text" id="parM"></td>
+            <td><input type="text" id="cadM"></td>   
+            <td><input type="text" id="proM"></td>
+            <td><button onclick="mM()">calcular</button></td>
+            <td id="resM"></td>
+          </tr><tr>
+            <td>História</td>
+            <td><input type="text" id="preH"></td>
+            <td><input type="text" id="parH"></td>
+            <td><input type="text" id="cadH"></td>
+            <td><input type="text" id="proH"></td>
+            <td><button onclick="mH()">calcular</button></td>
+            <td id="resH"></td>
+          </tr><tr>
+            <td>Geografia</td>
+            <td><input type="text" id="preG"></td>
+            <td><input type="text" id="parG"></td>
+            <td><input type="text" id="cadG"></td>
+            <td><input type="text" id="proG"></td>
+            <td><button onclick="mG()">calcular</button></td>
+            <td id="resG"></td>
+          </tr><tr>
+            <td>Ciências</td>
+            <td><input type="text" id="preC"></td>
+            <td><input type="text" id="parC"></td>
+            <td><input type="text" id="cadC"></td>
+            <td><input type="text" id="proC"></td>
+            <td><button onclick="mC()">calcular</button></td>
+            <td id="resC"></td>
+         </tr><tr>
+            <td>Inglês</td>
+            <td><input type="text" id="preI"></td>
+            <td><input type="text" id="parI"></td>
+            <td><input type="text" id="cadI"></td>
+            <td><input type="text" id="proI"></td>
+            <td><button onclick="mI()">calcular</button></td>
+            <td id="resI"></td>
+          </tr>
+
+
+
+        </tbody>
+      </table>
+      <br />
+      <h2 id="resf" >Média Final</h2>
+      
+      <button onclick="resf()">Calcular Média Final</button>
+
+      <script src="./script.js"></script>
+</html>

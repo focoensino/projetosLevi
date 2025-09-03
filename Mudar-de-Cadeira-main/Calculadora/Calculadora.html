@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora Digital</title>
+  </head>
+  <body>
+    <center>
+      <h1>Calculadora</h1>
+      <label form="q"></label>
+      <input type="text" id="x" placeholder="Calcule o X" required />
+      <br />
+      <br />
+      <input type="text" id="y" placeholder="Calcule o Y" required />
+      <br />
+      <br />
+      <input type="button" onclick="somar()" value="+" />
+      <input type="button" onclick="menos()" value="-" />
+      <input type="button" onclick="div()" value="/" />
+      <input type="button" onclick="m()" value="*" />
+      <h5 id="resultado">Resultado:</h5>
+    </center>
+  </body>
+
+  <script src="./script.js"></script>
+</html>
