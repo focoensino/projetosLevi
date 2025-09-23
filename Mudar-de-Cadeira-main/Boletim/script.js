@@ -6,12 +6,23 @@ function mP() {
 
 
 let media =( parseFloat(preP) + parseFloat(parP) +  parseFloat(cadP) + parseFloat(proP ) ) / 4
-
   let resP = document.querySelector("#resP");
-
- 
-
    resP.innerHTML =media;
+
+
+let sitP = document.querySelector('#sitP');
+
+
+
+if(media >=6){
+
+  sitP.innerHTML='aprovado'
+}else if(media <=4){
+  sitP.innerHTML='reprovado'
+}else{
+  sitP.innerHTML='recuperação'
+}
+
 }
 
 function mM() {
@@ -20,14 +31,22 @@ function mM() {
   let cadM = document.querySelector("#cadM").value;
   let proM = document.querySelector("#proM").value;
 
-
 let media =( parseFloat(preM) + parseFloat(parM) +  parseFloat(cadM) + parseFloat(proM ) ) / 4
 
   let resM = document.querySelector("#resM");
 
- 
-
    resM.innerHTML =media;
+
+
+if(media >=6){
+
+  sitM.innerHTML='aprovado'
+}else if(media <=4){
+  sitM.innerHTML='reprovado'
+}else{
+  sitM.innerHTML='recuperação'
+}
+
 }
 
 function mH() {
@@ -44,6 +63,16 @@ let media =( parseFloat(preH) + parseFloat(parH) +  parseFloat(cadH) + parseFloa
  
 
    resH.innerHTML =media;
+
+
+   if(media >=6){
+
+  sitH.innerHTML='aprovado'
+}else if(media <=4){
+  sitH.innerHTML='reprovado'
+}else{
+  sitH.innerHTML='recuperação'
+}
 }
 
 function mG() {
@@ -60,6 +89,16 @@ let media =( parseFloat(preG) + parseFloat(parG) +  parseFloat(cadG) + parseFloa
  
 
    resG.innerHTML =media;
+
+
+   if(media >=6){
+
+  sitG.innerHTML='aprovado'
+}else if(media <=4){
+  sitG.innerHTML='reprovado'
+}else{
+  sitG.innerHTML='recuperação'
+}
 }
 
 function mC() {
@@ -76,6 +115,15 @@ let media =( parseFloat(preC) + parseFloat(parC) +  parseFloat(cadC) + parseFloa
  
 
    resC.innerHTML =media;
+
+   if(media >=6){
+
+  sitC.innerHTML='aprovado'
+}else if(media <=4){
+  sitC.innerHTML='reprovado'
+}else{
+  sitC.innerHTML='recuperação'
+}
 }
 
 function mI() {
@@ -92,15 +140,25 @@ let media =( parseFloat(preI) + parseFloat(parI) +  parseFloat(cadI) + parseFloa
  
 
    resI.innerHTML =media;
+
+
+   if(media >=6){
+
+  sitI.innerHTML='aprovado'
+}else if(media <=4){
+  sitI.innerHTML='reprovado'
+}else{
+  sitI.innerHTML='recuperação'
+}
 }
 
 function resf() {
-  let resP = document.querySelector("#resP").value;
-  let resM = document.querySelector("#resM").value;
-  let resH = document.querySelector("#resH").value;
-  let resG = document.querySelector("#resG").value;
-  let resC = document.querySelector("#resC").value;
-  let resI = document.querySelector("#resI").value;
+  let resP = document.querySelector("#resP").innerHTML;
+  let resM = document.querySelector("#resM").innerHTML;
+  let resH = document.querySelector("#resH").innerHTML;
+  let resG = document.querySelector("#resG").innerHTML;
+  let resC = document.querySelector("#resC").innerHTML;
+  let resI = document.querySelector("#resI").innerHTML;
 console.log(resP)
 let mediaFinal =( parseFloat(resI) + parseFloat(resC) +  parseFloat(resG) + parseFloat(resH) + parseFloat(resM) + parseFloat(resP) ) / 6
 
@@ -108,5 +166,15 @@ let mediaFinal =( parseFloat(resI) + parseFloat(resC) +  parseFloat(resG) + pars
 
  
 
-   resf.innerHTML =mediaFinal;
+   resf.innerHTML =mediaFinal.toFixed(2);
+
+let resultado = document.querySelector('#resultado')
+
+   if(mediaFinal >=6){
+    resultado.innerHTML = 'Não foi mais do que sua obrigação'
+   }else if(mediaFinal <=4){
+    resultado.innerHTML = 'Jegue'
+   }else{
+    resultado.innerHTML = 'Mula'
+   }
 }

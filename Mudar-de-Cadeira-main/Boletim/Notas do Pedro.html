@@ -24,6 +24,7 @@
             <th>Prova</th>
             <th>Calcular </th>
             <th>Média Bimestral</th>
+            <th>Situação do Aluno</th>
           </tr>
         </thead>
         <tbody>
@@ -35,6 +36,7 @@
             <td><input type="text" id="proP"></td>
             <td><button onclick="mP()">calcular</button></td>
             <td id="resP"></td>
+            <td id="sitP"></td>
           </tr>
           <tr>
             <td>Matematica</td>
@@ -44,6 +46,7 @@
             <td><input type="text" id="proM"></td>
             <td><button onclick="mM()">calcular</button></td>
             <td id="resM"></td>
+            <td id="sitM"></td>
           </tr><tr>
             <td>História</td>
             <td><input type="text" id="preH"></td>
@@ -52,6 +55,7 @@
             <td><input type="text" id="proH"></td>
             <td><button onclick="mH()">calcular</button></td>
             <td id="resH"></td>
+            <td id="sitH"></td>
           </tr><tr>
             <td>Geografia</td>
             <td><input type="text" id="preG"></td>
@@ -60,6 +64,7 @@
             <td><input type="text" id="proG"></td>
             <td><button onclick="mG()">calcular</button></td>
             <td id="resG"></td>
+            <td id="sitG"></td>
           </tr><tr>
             <td>Ciências</td>
             <td><input type="text" id="preC"></td>
@@ -68,6 +73,7 @@
             <td><input type="text" id="proC"></td>
             <td><button onclick="mC()">calcular</button></td>
             <td id="resC"></td>
+            <td id="sitC"></td>
          </tr><tr>
             <td>Inglês</td>
             <td><input type="text" id="preI"></td>
@@ -76,6 +82,7 @@
             <td><input type="text" id="proI"></td>
             <td><button onclick="mI()">calcular</button></td>
             <td id="resI"></td>
+            <td id="sitI"></td>
           </tr>
 
 
@@ -84,6 +91,8 @@
       </table>
       <br />
       <h2 id="resf" >Média Final</h2>
+      <h4>Situação Final</h4>
+            <p id="resultado" style="border: 2px solid black; width: 200px;">&nbsp;</p>
       
       <button onclick="resf()">Calcular Média Final</button>
 

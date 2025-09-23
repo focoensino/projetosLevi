@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de Índice de Massa Corporal</title>
+  </head>
+  <body>
+    <center>
+      <h1>Índice de Massa Corporal</h1>
+      <label form="q"></label>
+      <input type="text" id="A" placeholder="Coloque sua Altura aqui..." required />
+      <br />
+      <br />
+      <input type="text" id="P" placeholder="Coloque seu Peso aqui..." required />
+      <br />
+      <br />
+      <input type="button" onclick="imc()" value="Calcular IMC" />
+      <h5 id="resultado">Seu Índice de Massa Corporal é de:</h5>
+      <h6 id="resimc"></h6>
+      
+    </center>
+  </body>
+
+  <script src="./scriptimc.js"></script>
+</html>
